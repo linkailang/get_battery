@@ -1,0 +1,10 @@
+[package]
+name = "BQ27220"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+embedded-hal = "0.2.7"
+linux-embedded-hal = "0.3.2"
+log = "0.4"
+env_logger = "0.10"
